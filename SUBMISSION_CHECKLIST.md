@@ -41,6 +41,7 @@
 
 - [x] `taroko_ndvi_post_eq_2024.tif` exported to Google Drive
 - [x] `taroko_delta_ndvi_eq_2024.tif` exported to Google Drive
+- [x] Google Drive `GEE_Exports` folder link added to README
 - [x] Export status table saved
 - [x] Integration summary completed
 - [x] Final reflection completed

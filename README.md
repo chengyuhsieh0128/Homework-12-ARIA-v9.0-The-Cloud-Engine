@@ -10,7 +10,7 @@ This repository contains a Google Earth Engine based notebook for cloud-scale ve
 - AOI BBOX: `[121.34526379253053, 24.046021742135874, 121.85149217685861, 24.35767637905926]`
 - Event date: `2024-04-03`
 - GEE project: `gmailapi-493513`
-- Drive export folder: `GEE_Exports`
+- Drive export folder: [`GEE_Exports`](https://drive.google.com/drive/u/0/folders/13aBuBjnCY5I15-4hqpRINSawOPq4123m)
 
 ## Main Files
 
@@ -76,6 +76,9 @@ The required Google Drive exports were completed in `GEE_Exports`:
 
 - `taroko_ndvi_post_eq_2024.tif`
 - `taroko_delta_ndvi_eq_2024.tif`
+
+Google Drive folder for exported GeoTIFFs:
+[`GEE_Exports`](https://drive.google.com/drive/u/0/folders/13aBuBjnCY5I15-4hqpRINSawOPq4123m)
 
 The Drive screenshot should be included in the final homework submission. The GeoTIFF files are intentionally not stored in this repository because they are exported to Google Drive.
 
