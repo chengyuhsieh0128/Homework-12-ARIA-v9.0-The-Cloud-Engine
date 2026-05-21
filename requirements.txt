@@ -1,0 +1,12 @@
+earthengine-api
+geemap
+numpy
+pandas
+matplotlib
+pillow
+requests
+imageio
+jupyter
+nbconvert
+nbformat
+ipykernel

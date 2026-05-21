@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Runtime logs
+*.log
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+
+# Earth Engine / cloud credentials
+.config/
+credentials
+earthengine*.json
+service-account*.json
+*credentials*.json
+*secret*.json
+!*.ipynb
+
+# Large raster exports should stay in Google Drive unless explicitly needed.
+*.tif
+*.tiff
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

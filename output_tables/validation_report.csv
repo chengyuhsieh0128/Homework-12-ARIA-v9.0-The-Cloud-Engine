@@ -1,0 +1,25 @@
+﻿item,status,note
+GEE initialized,PASS,Project: gmailapi-493513
+Sentinel-2 image count > 0,PASS,s2_count = 291
+Sentinel-1 image count > 0,PASS,s1_count = 146
+NDVI monthly DataFrame is non-empty,PASS,Rows = 75
+Task 2 area table exported,PASS,output_tables\task2_delta_ndvi_area.csv
+Task 3 high-confidence area table exported,PASS,output_tables\task3_high_conf_change_area.csv
+NDVI time-series figure exists,PASS,output_figures\task1_ndvi_timeseries.png
+NDVI spread figure exists,PASS,output_figures\task1_ndvi_spread.png
+Task 2 NDVI composite quicklook exists,PASS,output_figures\task2_ndvi_three_phase_composites.png
+Task 2 delta NDVI quicklook exists,PASS,output_figures\task2_delta_ndvi_maps.png
+Task 2 combined map quicklook exists,PASS,output_figures\task2_ndvi_composites_delta_maps.png
+Sentinel-1 VV time-series figure exists,PASS,output_figures\task3_s1_vv_timeseries.png
+Task 3 Sentinel-1 map quicklook exists,PASS,output_figures\task3_sentinel1_vv_delta_maps.png
+Task 3 delta VV map exists,PASS,output_figures\task3_delta_vv_map.png
+Task 1 CSV exists,PASS,output_tables\task1_ndvi_monthly_timeseries.csv
+Task 3 S1 CSV exists,PASS,output_tables\task3_s1_vv_timeseries.csv
+At least two export tasks started,PASS,Started/recorded task count = 2; check GEE Tasks and Drive manually.
+Export task status checked,PASS,"Task states: ['COMPLETED', 'COMPLETED']"
+Google Drive GEE_Exports screenshot,MANUAL,Recommended file path: output_exports_notes/google_drive_exports_screenshot.png
+Interactive map screenshots,PASS,"geemap AOI, Task 2, and Task 3 screenshots are saved in output_figures."
+Bonus 1 InSAR answers,MANUAL,Fill only after reading the assigned interferogram / reference figure.
+Bonus 2 GIF,PASS,output_figures\taroko_ndvi_timelapse.gif
+Bonus 2 GIF interpretation,PASS,50–100 字動畫變化說明已加入 notebook。
+geemap interactive HTML files,PASS,geemap HTML files are saved in output_exports_notes.

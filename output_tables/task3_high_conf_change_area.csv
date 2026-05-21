@@ -1,0 +1,2 @@
+﻿phase,condition,area_ha
+high_conf_change,delta_eq < -0.15 AND abs(delta_vv) > 2 dB,537.3748517795242

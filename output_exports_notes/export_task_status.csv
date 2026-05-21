@@ -1,0 +1,3 @@
+﻿description,state,id,creation_timestamp_ms,update_timestamp_ms,destination_uris,note
+taroko_ndvi_post_eq_2024,COMPLETED,C23SHYHFE7EEX2E3VT645BXW,1779250046033,1779250910679,https://drive.google.com/#folders/13aBuBjnCY5I15-4hqpRINSawOPq4123m,Latest status queried from ee.batch.Task.list(). Duplicate same-description tasks may exist.
+taroko_delta_ndvi_eq_2024,COMPLETED,N2LZUSPI2LRRBDG5ZSBBYPWK,1779250047442,1779251261448,https://drive.google.com/#folders/13aBuBjnCY5I15-4hqpRINSawOPq4123m,Latest status queried from ee.batch.Task.list(). Duplicate same-description tasks may exist.

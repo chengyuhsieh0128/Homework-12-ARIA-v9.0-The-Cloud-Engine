@@ -1,0 +1,4 @@
+﻿phase,condition,area_ha
+earthquake_damage_area,delta_eq < -0.15,7740.145333160748
+dam_or_later_stage_damage_area,delta_dam < -0.15,6257.677280919049
+total_accumulated_loss_area,delta_total < -0.15,6839.0396207170415
